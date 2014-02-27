@@ -1,3 +1,5 @@
+![Logo](https://raw.github.com/SB-UnB/Tutoriais/master/Logo/logo.jpg)
+
 O Google Drive (GDrive) é um entre vários sistemas de armazenamento de dados na Nuvem. Em Fevereiro de 2014, o GDrive foi adotado no ramo no lugar do Dropbox, devido ao maior espaço disponível por padrão para usuários gratuitos (15 GB).
 
 1.	Crie uma Conta do Google (a conta do Google é uma conta unificada para os serviços Gmail, Google+, GDrive, Agenda, etc);
