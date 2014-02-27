@@ -9,31 +9,31 @@ Benefícios de ser Membro IEEE:
 Entrar no site: www.ieee.org
 
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_01.png) 
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_02.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_03.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_04.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_05.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_06.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_07.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_08.png) 
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_08_2.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_09.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_10.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_11.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_12.png)
-
+***
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_12.png)
 
 PRONTO! Sua inscrição no IEEE está concluída. Você visualizará na tela a confirmação de pagamento e o seu número de Membresia do IEEE, com ele que você tem acesso aos descontos e benefícios.
