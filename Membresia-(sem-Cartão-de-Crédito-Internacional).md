@@ -1,4 +1,5 @@
 ![Logo](https://raw.github.com/SB-UnB/Tutoriais/master/Logo/logo.jpg)
+
 Este guia tem como objetivo ajudar aos interessados que não possuem Cartão de Crédito Internacional a criar sua conta de usuário no IEEE , conhecida como Web Account. Para isto é importante realizar os seguintes passos que mostraremos.
 
 Pagamento da Membresia no valor de U$ 27,00 deverá ser feito na Conta Corrente da Seção IEEE Brasília. Os dados da conta são: 
