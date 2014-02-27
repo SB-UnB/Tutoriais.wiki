@@ -34,6 +34,8 @@ Entrar no site: www.ieee.org
 
 ![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_12.png)
 
+![](https://raw.github.com/SB-UnB/Tutoriais/master/Membresia/imagens/membresia_12.png)
+
 PRONTO! Sua inscrição no IEEE está concluída. Você visualizará na tela a confirmação de pagamento e o seu número de Membresia do IEEE, com ele que você tem acesso aos descontos e benefícios.
 O Ramo Estudantil IEEE UnB agradece pela confiança.
 
