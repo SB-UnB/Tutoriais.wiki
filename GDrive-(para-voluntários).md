@@ -1,4 +1,4 @@
-Por @@SB-UnB/ti
+Por @SB-UnB/ti
 
 O Google Drive (GDrive) é um entre vários sistemas de armazenamento de dados na Nuvem. Em Fevereiro de 2014, o GDrive foi adotado no ramo no lugar do Dropbox, devido ao maior espaço disponível por padrão para usuários gratuitos (15 GB).
 
