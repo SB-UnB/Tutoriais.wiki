@@ -29,5 +29,6 @@ https://itunes.apple.com/br/app/google-drive/id507874739?mt=8
 
 
 https://itunes.apple.com/br/app/google-drive/id507874739?mt=8
+
 E na loja do Windows Phone:
 http://www.windowsphone.com/pt-br/store/app/google-drive-on-wp/b3e46abe-5fc6-48c5-b4ab-c27acc4d5308
