@@ -1,3 +1,5 @@
+Por @@SB-UnB/ti
+
 O Google Drive (GDrive) é um entre vários sistemas de armazenamento de dados na Nuvem. Em Fevereiro de 2014, o GDrive foi adotado no ramo no lugar do Dropbox, devido ao maior espaço disponível por padrão para usuários gratuitos (15 GB).
 
 1.	Crie uma Conta do Google (a conta do Google é uma conta unificada para os serviços Gmail, Google+, GDrive, Agenda, etc);
@@ -31,3 +33,5 @@ https://itunes.apple.com/br/app/google-drive/id507874739?mt=8
 https://itunes.apple.com/br/app/google-drive/id507874739?mt=8
 E na loja do Windows Phone:
 http://www.windowsphone.com/pt-br/store/app/google-drive-on-wp/b3e46abe-5fc6-48c5-b4ab-c27acc4d5308
+
+Por @SB-UnB/ti
