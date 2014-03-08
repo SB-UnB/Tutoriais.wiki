@@ -12,6 +12,15 @@ Pagamento da Membresia no valor de U$ 27,00 deverá ser feito na Conta Corrente 
 Depois que você efetuar o depósito ou transferência, por gentileza, envio o comprovante para
 > yuri.g.rocha@ieee.org
 
+Juntamente com as seguintes informações:
+> Tipo de Memebresia (Estudantil ou Profissional)
+
+> Novo Membro ou Renovação
+
+> Nome Completo
+
+> Numero da Membresia
+
 Validade da Membresia: 31 de Dez de 2014.
 Benefícios de ser Membro IEEE: www.ieee.org/go/unb
 
@@ -44,7 +53,14 @@ PRONTO! Sua inscrição no IEEE está quase concluída, e a sua parte já está 
 Depois que você efetuar o depósito ou transferência, por gentileza, envio o comprovante para
 > yuri.g.rocha@ieee.org
 
+Juntamente com as seguintes informações:
+> Tipo de Memebresia (Estudantil ou Profissional)
 
+> Novo Membro ou Renovação
+
+> Nome Completo
+
+> Numero da Membresia
 
 
 
