@@ -5,8 +5,11 @@ Este guia tem como objetivo ajudar aos interessados que não possuem Cartão de 
 Pagamento da Membresia no valor de U$ 27,00 deverá ser feito na Conta Corrente da Seção IEEE Brasília. Os dados da conta são: 
 
 > Banco do Brasil (001)
+
 > Agência 3603-X
+
 > CC 18974-X
+
 > Valor: R$ 65,00.
 
 Depois que você efetuar o depósito ou transferência, por gentileza, envio o comprovante para
