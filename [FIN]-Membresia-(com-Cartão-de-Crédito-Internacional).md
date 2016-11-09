@@ -40,4 +40,4 @@ PRONTO! Sua inscrição no IEEE está concluída. Você visualizará na tela a c
 O Ramo Estudantil IEEE UnB agradece pela confiança.
 
 Duvidas:
->yuri.g.rocha@ieee.org
+>sb.ieee.unb@ieee.org
